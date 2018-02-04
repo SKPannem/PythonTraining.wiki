@@ -1,5 +1,5 @@
 Welcome to the PythonTraining wiki!
-* [Python]()<br>
+* [Python](https://github.com/SKPannem/PythonTraining/wiki#for-python)<br>
 
 # For Python: 
     *  https://www.python.org
