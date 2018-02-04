@@ -1,8 +1,7 @@
 Welcome to the PythonTraining wiki!
 * [Python]()<br>
 
-
-## For Testing: 
+# For Python: 
     *  https://www.python.org
 
 
